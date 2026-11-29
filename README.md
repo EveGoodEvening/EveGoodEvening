@@ -125,6 +125,7 @@ I'm EveGoodEvening. I tune AI coding agents and build plugins for them, write sm
 ## Explainers & writing
 
 <table>
+  <tbody>
   <tr>
     <td width="50%" valign="top">
       <a href="https://evegoodevening.github.io/ai-eli5/"><img src="assets/covers/ai-eli5.png" width="100%" alt="The ELI5 AI home page: AI, made plain. Visual guides to what happens before, during, and after a language model learns to talk."></a>
@@ -140,4 +141,15 @@ I'm EveGoodEvening. I tune AI coding agents and build plugins for them, write sm
       <a href="https://github.com/EveGoodEvening/hand-walker/blob/main/%E7%AC%AC%201%20%E7%AB%A0.md"><b>Read chapter 1</b></a><br><br>
     </td>
   </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td width="50%" valign="top">
+        <h3><a href="https://github.com/EveGoodEvening/workshops">workshops</a></h3>
+        Chinese-language technical talks and visual walkthroughs on Transformer attention, DeepInfer’s inference pipeline, and practical agent skills.<br><br>
+        <a href="https://evegoodevening.github.io/workshops/"><b>Browse the workshops</b></a>
+      </td>
+      <td width="50%"></td>
+    </tr>
+  </tbody>
 </table>
