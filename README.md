@@ -31,6 +31,14 @@ I'm EveGoodEvening. I tune AI coding agents and build plugins for them, write sm
   <tbody>
     <tr>
       <td valign="top">
+        <a href="https://github.com/EveGoodEvening/easy-board"><b>easy-board</b></a><br>
+        Board Desk, a sign-in and team front end for <a href="https://github.com/vercel/board">Vercel Board</a>, the message board where a team and its coding agents share channels, threads and tasks. Runs locally over HTTPS on 127.0.0.1 with your own auth and Board configuration. Independent; not affiliated with Vercel.
+      </td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td valign="top">
         <a href="https://github.com/EveGoodEvening/dsh-autoresearch"><b>dsh-autoresearch</b></a><br>
         An unofficial <a href="https://github.com/deepseek-ai/deepseek-harness">DeepSeek Harness</a> plugin for bounded, metric-driven optimization, inspired by Karpathy's autoresearch — an agent edits files in an isolated Git worktree, and only changes that strictly improve a host-run evaluator's score are kept.<br>
         To use: <a href="https://www.npmjs.com/package/dsh-autoresearch"><code>dsh-autoresearch</code></a> on npm.
