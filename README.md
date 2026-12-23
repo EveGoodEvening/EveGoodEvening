@@ -108,10 +108,10 @@ I'm EveGoodEvening. I tune AI coding agents and build plugins for them, write sm
         <a href="https://evegoodevening.github.io/hand-walker-parkour/"><b>Play online</b></a>
       </td>
       <td width="50%" valign="top">
-        <a href="https://evegoodevening.github.io/honey-i-want-fish/"><img src="assets/covers/honey-i-want-fish.jpg" width="100%" alt="A man in a dark jacket stands on the seabed beneath a megalodon many times his length, in murky blue-green water."></a>
+        <a href="https://evegoodevening.github.io/honey-i-want-fish/"><img src="assets/covers/honey-i-want-fish.jpg" width="100%" alt="A diver points a speargun at a megalodon with its jaws open in deep blue water."></a>
         <h3><a href="https://github.com/EveGoodEvening/honey-i-want-fish">honey-i-want-fish</a></h3>
-        <b>《老公，我想吃鱼了 · 深海·晚餐》</b><br>
-        A browser-based three.js underwater action game: a wife says she wants fish for dinner, so her husband dives into the East China Sea with a fish knife and fights a great white, two tiger sharks, and a 16-metre megalodon.<br><br>
+        <b>《老公，我想吃鱼了》</b><br>
+        A browser-based three.js game about first-person spearfishing and cooking: dive in six different locations to catch dinner, from sea bream to the very big fish your wife saw on the news.<br><br>
         <a href="https://evegoodevening.github.io/honey-i-want-fish/"><b>Play online</b></a><br><br>
       </td>
     </tr>
