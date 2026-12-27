@@ -119,11 +119,11 @@ I'm EveGoodEvening. I tune AI coding agents and build plugins for them, write sm
   <tbody>
     <tr>
       <td width="50%" valign="top">
-        <a href="https://evegoodevening.github.io/flower-arranging/"><img src="assets/covers/flower-arranging.jpg" width="100%" alt="Fleur Atelier desktop workspace with a flower catalog, a 3D bouquet in a white vase, and stem adjustment controls."></a>
+        <a href="https://evegoodevening.github.io/flower-arranging/"><img src="assets/covers/flower-arranging.jpg" width="100%" alt="A sunlit bouquet of roses, tulips and hydrangeas in a ceramic vase, with a flower catalog on the left and stem controls on the right."></a>
         <h3><a href="https://github.com/EveGoodEvening/flower-arranging">flower-arranging</a></h3>
-        <b>拾花 · Fleur Atelier</b><br>
-        A browser-based 3D flower-arranging studio with procedural flowers and vases: compose bouquets, adjust each stem, and save or export your work.<br><br>
-        <a href="https://evegoodevening.github.io/flower-arranging/"><b>Open the studio</b></a>
+        <b>《插花游戏》</b><br>
+        A free 3D flower-arranging game for your browser. Choose a vase, adjust each stem, and save a photo of the whole bouquet or a close-up of a single bloom.<br><br>
+        <a href="https://evegoodevening.github.io/flower-arranging/"><b>Play online</b></a>
       </td>
       <td width="50%"></td>
     </tr>
