@@ -101,7 +101,7 @@ I'm EveGoodEvening. I tune AI coding agents and build plugins for them, write sm
   <tbody>
     <tr>
       <td width="50%" valign="top">
-        <a href="https://evegoodevening.github.io/hand-walker-parkour/"><img src="assets/covers/hand-walker-parkour.jpg" width="100%" alt="A student in a blue school uniform walks on their hands down a grey high-school corridor, past classmates' legs and cleaning carts."></a>
+        <a href="https://evegoodevening.github.io/hand-walker-parkour/"><img src="assets/covers/hand-walker-parkour.jpg" width="100%" alt="A student wearing a backpack walks on their hands down a school corridor. Classmates line the walls, and two cleaning carts narrow the path ahead."></a>
         <h3><a href="https://github.com/EveGoodEvening/hand-walker-parkour">hand-walker-parkour</a></h3>
         <b>《手行者 · 跑酷》</b><br>
         A browser-based three.js parkour game adapted from my AI-written novel <a href="https://github.com/EveGoodEvening/hand-walker">《手行者》</a>: walk on your hands through a high school, five chapters in about 15 minutes.<br><br>
